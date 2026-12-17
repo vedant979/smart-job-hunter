@@ -1,0 +1,11 @@
+# Never commit personal resumes or candidate credentials
+candidate-profile.md
+*.pdf
+*.docx
+*.doc
+.env
+.env.*
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
